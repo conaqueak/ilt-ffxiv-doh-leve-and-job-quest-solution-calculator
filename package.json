@@ -3,7 +3,8 @@
 	"version": "1.0.0",
 	"scripts": {
 		"start": "webpack serve",
-		"build": "webpack --mode=production"
+		"build": "webpack --mode=production",
+		"lint": "eslint ./src --ext .js,.jsx,.ts,.tsx"
 	},
 	"author": "icedlemontea",
 	"license": "ISC",
