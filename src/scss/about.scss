@@ -1,0 +1,14 @@
+#root > .app > .about {
+    ul {
+        display: flex;
+        justify-content: center;
+        list-style: none;
+        li {
+            color: #eeeeee;
+            text-shadow: 0 0 5px #000000;
+        }
+        li:not(:first-child) {
+            margin-left: 1rem;
+        }
+    }
+}
