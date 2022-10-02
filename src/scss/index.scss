@@ -1,0 +1,41 @@
+@font-face {
+    font-family: 'HarmonyOS';
+    src: url(https://oss.coinaqrs.com/ffxiv/font/HarmonyOS_Sans_SC_Regular.ttf);
+}
+
+@font-face {
+    font-family: 'FFXIV';
+    src: url(https://oss.coinaqrs.com/ffxiv/font/lodestone/FFXIV_Lodestone_SSF.ttf);
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    border: 0;
+    box-sizing: border-box;
+    user-select: none;
+    font-family: 'HarmonyOS';
+    font-size: 14px;
+    color: rgba(0, 0, 0, .8);
+}
+
+html {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(https://oss.coinaqrs.com/ffxiv/image/website/radz_at_han_background.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+body {
+    margin-block-start: 0;
+    margin-block-end: 0;
+}
+
+#root {
+    position: relative;
+    height: 100%;
+}
