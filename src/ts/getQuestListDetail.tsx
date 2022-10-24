@@ -1,6 +1,7 @@
 import { saveAs } from 'file-saver';
 
 import CSVStore from '../store/csv';
+import ScheduleStore from '../store/schedule';
 
 import deepCopy from '../utils/deepCopy';
 import { turnNestedArrayToSingleArray } from '../utils/arrayExtension';
@@ -516,20 +517,20 @@ export function getBasicMaterialListByQuestList(questList: any[]) {
 }
 
 // 导出物品清单为Lisbeth订单
-// export function exportLisbethOrder() {
-//     const dataSet = ScheduleStore.scheduleProductList;
-//     let result = [];
-//     for(let i = 0; i < dataSet.length; i++) {
-//         const object = {
-//             Id: i + 1,
-//             Item: dataSet[i].id,
-//             Amount: dataSet[i].amount,
-//             Enabled: true,
-//             Type: ScheduleStore.scheduleJobEnglishName,
-//             QuickSynth: dataSet[i].hq ? false : true
-//         }
-//         result.push(JSON.stringify(object));
-//     }
-//     var blob = new Blob([`[${result.join(',')}]`], {type: "text/plain;charset=utf-8"});
-//     saveAs(blob, `[凍檸茶理符计算器] Lisbeth订单：${ScheduleStore.jobName}.json`);
-// }
+export function exportLisbethOrder() {
+    const dataSet = ScheduleStore.scheduleProductList;
+    let result = [];
+    for(let i = 0; i < dataSet.length; i++) {
+        const object = {
+            Id: i + 1,
+            Item: dataSet[i].id,
+            Amount: dataSet[i].amount,
+            Enabled: true,
+            Type: ScheduleStore.scheduleJobEnglishName,
+            QuickSynth: dataSet[i].hq ? false : true
+        }
+        result.push(JSON.stringify(object));
+    }
+    var blob = new Blob([`[${result.join(',')}]`], {type: "text/plain;charset=utf-8"});
+    saveAs(blob, `[凍檸茶理符计算器] Lisbeth订单：${ScheduleStore.jobName}.json`);
+}

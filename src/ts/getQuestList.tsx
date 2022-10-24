@@ -1,4 +1,5 @@
 import CSVStore from '../store/csv';
+import ScheduleStore from '../store/schedule';
 import { turnNestedArrayToSingleArray } from '../utils/arrayExtension';
 
 import deepCopy from '../utils/deepCopy';
