@@ -1,0 +1,10 @@
+#root > .app {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    > div:nth-last-child(2) {
+        margin-top: 1rem;
+    }
+}
