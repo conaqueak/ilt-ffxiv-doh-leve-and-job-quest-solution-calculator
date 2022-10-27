@@ -1,5 +1,6 @@
 import * as React from 'react';
 
+import Customization from './components/customization';
 import { About } from './components/about';
 
 export class App extends React.Component {
@@ -7,6 +8,7 @@ export class App extends React.Component {
         return (
             <div className="app">
                 <div className="board_container">
+					<Customization />
                 </div>
                 <About />
                 <div id="tooltip" />
