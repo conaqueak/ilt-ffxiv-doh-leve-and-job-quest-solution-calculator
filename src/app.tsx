@@ -4,6 +4,7 @@ import Customization from './components/customization';
 import Scheme from './components/scheme';
 import Schedule from './components/schedule';
 import Workbench from './components/workbench';
+import Reservation from './components/reservation';
 import { About } from './components/about';
 
 export class App extends React.Component {
@@ -15,6 +16,7 @@ export class App extends React.Component {
                     <Scheme />
                     <Schedule />
                     <Workbench />
+                    <Reservation />
                 </div>
                 <About />
                 <div id="tooltip" />
